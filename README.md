@@ -205,7 +205,7 @@ results/accuracy_curve.png
 
 ## 👤 作者
 
-* Name: xxx
+* Name: xly
 * Course: Machine Learning
 * Date: 2026
 
